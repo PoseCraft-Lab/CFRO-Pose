@@ -1,0 +1,29 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Datasets and checkpoints (hosted separately)
+dataset/*.npz
+dataset/*.mat
+/checkpoint/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+
+# Logs and temporary outputs
+logs/
+*.log
+*.csv
+demo/output/
+demo/image/result_*
+demo/lib/checkpoint/*.pth
+demo/lib/checkpoint/*.weights
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
